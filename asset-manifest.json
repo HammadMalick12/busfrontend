@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/busfrontend/static/css/main.53922523.css",
+    "main.js": "/busfrontend/static/js/main.b1e4b638.js",
+    "index.html": "/busfrontend/index.html",
+    "main.53922523.css.map": "/busfrontend/static/css/main.53922523.css.map",
+    "main.b1e4b638.js.map": "/busfrontend/static/js/main.b1e4b638.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.53922523.css",
+    "static/js/main.b1e4b638.js"
+  ]
+}
